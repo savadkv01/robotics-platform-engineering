@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Build / ROS2
+build/
+install/
+log/
+
+# Data & models (keep large artifacts out of git)
+*.bag
+*.mcap
+*.onnx
+*.engine
+*.pt
+*.pth
+*.pkl
+datasets/**
+!datasets/README.md
+!datasets/.gitignore
+!datasets/samples/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Secrets / env
+.env
+*.pem
+*.key
+secrets/

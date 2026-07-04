@@ -1,0 +1,7 @@
+# Large / raw datasets — never commit
+*
+!.gitignore
+!README.md
+!samples/
+samples/**/*.bag
+samples/**/*.mcap
