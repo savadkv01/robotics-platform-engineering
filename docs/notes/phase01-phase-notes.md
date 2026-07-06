@@ -37,5 +37,5 @@
 - Which cloud vendors (AWS/Azure/GCP) are investing most heavily in robotics-specific platform services, and how does that align with my existing Azure background?
 
 ## Links
-- Prompt used: [prompts/Phase01/Prompt.md](../../prompts/Phase01/Prompt.md)
-- References that helped: see the References section of the Phase 01 deliverable and [prompts/Phase01/Resources.md](../../prompts/Phase01/Resources.md)
+- Prompt used: [.github/prompts/phase01-robotics-industry-overview.prompt.md](../../.github/prompts/phase01-robotics-industry-overview.prompt.md)
+- References that helped: see the References section of the Phase 01 deliverable and the Resources section of the phase prompt.

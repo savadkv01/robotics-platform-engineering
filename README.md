@@ -31,20 +31,19 @@ Target roles after completion:
 
 ## How To Use This Repository
 
-1. Open **GitHub Copilot Chat** in VS Code.
-2. Open the phase you want, e.g. [prompts/Phase01/Prompt.md](prompts/Phase01/Prompt.md).
-3. Copy the **prompt block** into Copilot Chat and run it.
-4. Copilot generates the full learning material (theory, code, labs, diagrams, assessments).
-5. Work through the phase, then use the phase [Checklist.md](prompts/Phase01/Checklist.md) before advancing.
-6. Track your progress in [LEARNING_PLAN.md](LEARNING_PLAN.md).
+1. Open **GitHub Copilot Chat** in VS Code (Agent mode).
+2. Run the phase you want as a prompt, e.g. type `/phase01-robotics-industry-overview` in Copilot Chat, or open [.github/prompts/phase01-robotics-industry-overview.prompt.md](.github/prompts/phase01-robotics-industry-overview.prompt.md) and run it.
+3. Copilot generates the full learning material (deep theory, code, labs, diagrams, assessments).
+4. Each prompt file has an embedded **completion checklist** and **resources** section — tick the checklist before advancing.
+5. Track your progress in [LEARNING_PLAN.md](LEARNING_PLAN.md).
 
-Each prompt is **self-contained** and **never depends on another prompt**.
+Each prompt is **self-contained** and **never depends on another prompt**. Deep theory comes first, then a practical (Docker-first) implementation.
 
 ---
 
 ## Learning Principles
 
-- **Industry roadmap, not a university course.** Everything is practical.
+- **Deep theory first, then practical.** Go to first principles, then make it concrete with code.
 - **Every theory topic has a practical implementation.**
 - **Open-source first.** Commercial tools are only ever *optional*.
 - **Simulation before hardware.** Hardware appears only in the later phases.
@@ -56,30 +55,30 @@ Each prompt is **self-contained** and **never depends on another prompt**.
 
 | # | Phase | Focus |
 |---|-------|-------|
-| 01 | [Robotics Industry Overview](prompts/Phase01/Prompt.md) | Landscape, categories, business models |
-| 02 | [Engineering Mathematics](prompts/Phase02/Prompt.md) | Practical robotics math |
-| 03 | [Python for Robotics](prompts/Phase03/Prompt.md) | NumPy, OpenCV, async, packaging |
-| 04 | [Linux & Docker](prompts/Phase04/Prompt.md) | Ubuntu, containers, networking |
-| 05 | [Electronics Fundamentals](prompts/Phase05/Prompt.md) | Voltage → circuits (zero knowledge) |
-| 06 | [Embedded Systems](prompts/Phase06/Prompt.md) | MCUs, GPIO, ESP32, Raspberry Pi |
-| 07 | [Sensors & Perception](prompts/Phase07/Prompt.md) | Every major sensor |
-| 08 | [Industrial Communication](prompts/Phase08/Prompt.md) | CAN, Modbus, DDS, MQTT, OPC UA |
-| 09 | [ROS2 Deep Dive](prompts/Phase09/Prompt.md) | Production ROS2 |
-| 10 | [Robot Modeling](prompts/Phase10/Prompt.md) | URDF, Xacro, TF, RViz |
-| 11 | [Simulation](prompts/Phase11/Prompt.md) | Gazebo, Isaac Sim, digital twins |
-| 12 | [Computer Vision](prompts/Phase12/Prompt.md) | OpenCV, YOLO, VLMs |
-| 13 | [Navigation](prompts/Phase13/Prompt.md) | SLAM, Nav2, planning |
-| 14 | [AI for Robotics](prompts/Phase14/Prompt.md) | ML, RL, embodied AI |
-| 15 | [Robotics Data Engineering](prompts/Phase15/Prompt.md) | ROS bags, Kafka, Lakehouse |
-| 16 | [Cloud Robotics](prompts/Phase16/Prompt.md) | Edge/cloud, K8s, fleets |
-| 17 | [Edge AI](prompts/Phase17/Prompt.md) | ONNX, TensorRT, quantization |
-| 18 | [MLOps](prompts/Phase18/Prompt.md) | Training, deployment, registry |
-| 19 | [Platform Engineering](prompts/Phase19/Prompt.md) | Observability, security, IaC |
-| 20 | [Enterprise Robotics Architecture](prompts/Phase20/Prompt.md) | Warehouse, airport, hospital… |
-| 21 | [Capstone Design](prompts/Phase21/Prompt.md) | Platform architecture |
-| 22 | [Capstone Implementation](prompts/Phase22/Prompt.md) | Build it locally with Docker |
-| 23 | [Hardware Implementation](prompts/Phase23/Prompt.md) | Build a real robot |
-| 24 | [Career Preparation](prompts/Phase24/Prompt.md) | Portfolio, interviews |
+| 01 | [Robotics Industry Overview](.github/prompts/phase01-robotics-industry-overview.prompt.md) | Landscape, categories, business models |
+| 02 | [Engineering Mathematics](.github/prompts/phase02-engineering-mathematics.prompt.md) | Robotics math from first principles |
+| 03 | [Python for Robotics](.github/prompts/phase03-python-for-robotics.prompt.md) | NumPy, OpenCV, async, packaging |
+| 04 | [Linux & Docker](.github/prompts/phase04-linux-and-docker.prompt.md) | Ubuntu, containers, networking |
+| 05 | [Electronics Fundamentals](.github/prompts/phase05-electronics-fundamentals.prompt.md) | Voltage → circuits (zero knowledge) |
+| 06 | [Embedded Systems](.github/prompts/phase06-embedded-systems.prompt.md) | MCUs, GPIO, ESP32, Raspberry Pi |
+| 07 | [Sensors & Perception](.github/prompts/phase07-sensors-and-perception.prompt.md) | Every major sensor |
+| 08 | [Industrial Communication](.github/prompts/phase08-industrial-communication.prompt.md) | CAN, Modbus, DDS, MQTT, OPC UA |
+| 09 | [ROS2 Deep Dive](.github/prompts/phase09-ros2-deep-dive.prompt.md) | Production ROS2 |
+| 10 | [Robot Modeling](.github/prompts/phase10-robot-modeling.prompt.md) | URDF, Xacro, TF, RViz |
+| 11 | [Simulation](.github/prompts/phase11-simulation.prompt.md) | Gazebo, Isaac Sim, digital twins |
+| 12 | [Computer Vision](.github/prompts/phase12-computer-vision.prompt.md) | OpenCV, YOLO, VLMs |
+| 13 | [Navigation](.github/prompts/phase13-navigation.prompt.md) | SLAM, Nav2, planning |
+| 14 | [AI for Robotics](.github/prompts/phase14-ai-for-robotics.prompt.md) | ML, RL, embodied AI |
+| 15 | [Robotics Data Engineering](.github/prompts/phase15-robotics-data-engineering.prompt.md) | ROS bags, Kafka, Lakehouse |
+| 16 | [Cloud Robotics](.github/prompts/phase16-cloud-robotics.prompt.md) | Edge/cloud, K8s, fleets |
+| 17 | [Edge AI](.github/prompts/phase17-edge-ai.prompt.md) | ONNX, TensorRT, quantization |
+| 18 | [MLOps](.github/prompts/phase18-mlops.prompt.md) | Training, deployment, registry |
+| 19 | [Platform Engineering](.github/prompts/phase19-platform-engineering.prompt.md) | Observability, security, IaC |
+| 20 | [Enterprise Robotics Architecture](.github/prompts/phase20-enterprise-robotics-architecture.prompt.md) | Warehouse, airport, hospital… |
+| 21 | [Capstone Design](.github/prompts/phase21-capstone-design.prompt.md) | Platform architecture |
+| 22 | [Capstone Implementation](.github/prompts/phase22-capstone-implementation.prompt.md) | Build it locally with Docker |
+| 23 | [Hardware Implementation](.github/prompts/phase23-hardware-implementation.prompt.md) | Build a real robot |
+| 24 | [Career Preparation](.github/prompts/phase24-career-preparation.prompt.md) | Portfolio, interviews |
 
 See the full narrative in [ROADMAP.md](ROADMAP.md).
 
@@ -106,10 +105,12 @@ Robotics-Platform-Engineer-Learning/
 ├── scripts/
 ├── docker/
 ├── datasets/
-└── prompts/
-    ├── Phase01/ { Prompt.md, Checklist.md, Resources.md }
-    ├── Phase02/ ...
-    └── Phase24/ ...
+└── .github/
+    ├── copilot-instructions.md
+    └── prompts/
+        ├── phase01-robotics-industry-overview.prompt.md
+        ├── phase02-engineering-mathematics.prompt.md
+        └── … phase24-career-preparation.prompt.md
 ```
 
 ---

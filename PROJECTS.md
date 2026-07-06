@@ -1,6 +1,6 @@
 # PROJECTS
 
-The project catalog. **Mini projects** live at the end of every phase; **large projects** span multiple phases. Build these into your GitHub portfolio (see [Phase 24](prompts/Phase24/Prompt.md)).
+The project catalog. **Mini projects** live at the end of every phase; **large projects** span multiple phases. Build these into your GitHub portfolio (see [Phase 24](.github/prompts/phase24-career-preparation.prompt.md)).
 
 ---
 

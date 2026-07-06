@@ -61,6 +61,6 @@
 - How does covariance propagate through a chain of transforms (needed for EKF-SLAM)?
 
 ## Links
-- Prompt used: [prompts/Phase02/Prompt.md](../../prompts/Phase02/Prompt.md)
+- Prompt used: [.github/prompts/phase02-engineering-mathematics.prompt.md](../../.github/prompts/phase02-engineering-mathematics.prompt.md)
 - References that helped: see the References section of the Phase 02 deliverable
-  and [prompts/Phase02/Resources.md](../../prompts/Phase02/Resources.md)
+  and the Resources section of the phase prompt.

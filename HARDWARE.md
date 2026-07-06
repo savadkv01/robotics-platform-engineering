@@ -71,7 +71,7 @@ Full purchasing detail with quantities and price bands is in [BOM.md](BOM.md).
 - Double-check polarity before powering on.
 - Use a multimeter before connecting new circuits.
 - Treat LiPo batteries with care (charging, storage, physical damage).
-- Full safety guidance is generated in [Phase 05](prompts/Phase05/Prompt.md) and [Phase 23](prompts/Phase23/Prompt.md).
+- Full safety guidance is generated in [Phase 05](.github/prompts/phase05-electronics-fundamentals.prompt.md) and [Phase 23](.github/prompts/phase23-hardware-implementation.prompt.md).
 
 ---
 

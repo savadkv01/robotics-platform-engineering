@@ -49,11 +49,11 @@ Do not rush Stages B and C — they close the largest knowledge gaps for a data 
 
 ## Weekly Ritual
 
-1. Open the phase `Prompt.md`, run it in Copilot Chat, and save the generated material into your own notes.
+1. Run the phase prompt in Copilot Chat (e.g. `/phase01-robotics-industry-overview`) and save the generated material into your own notes.
 2. Do all **Labs** and the **Mini Project**.
 3. Complete the **Assessment** honestly.
-4. Tick every item in the phase `Checklist.md`.
-5. Commit your work to your personal GitHub portfolio (see [Phase 24](prompts/Phase24/Prompt.md)).
+4. Tick every item in the prompt's embedded **completion checklist**.
+5. Commit your work to your personal GitHub portfolio (see [Phase 24](.github/prompts/phase24-career-preparation.prompt.md)).
 
 ---
 

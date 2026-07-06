@@ -1,6 +1,6 @@
 # ROADMAP
 
-The journey from **Data Engineer** to **Robotics Platform Engineer**, expressed as 24 focused phases across five stages. Each phase has a self-contained Copilot prompt under [prompts/](prompts/).
+The journey from **Data Engineer** to **Robotics Platform Engineer**, expressed as 24 focused phases across five stages. Each phase has a self-contained Copilot prompt under [.github/prompts/](.github/prompts/).
 
 ---
 

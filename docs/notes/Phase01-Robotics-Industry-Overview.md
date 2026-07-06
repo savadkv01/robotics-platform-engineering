@@ -276,7 +276,7 @@ Delivered at: [docs/notes/phase01-market-landscape-report.md](phase01-market-lan
 
 ## 15. Completion Checklist
 
-Before moving to Phase 02, confirm (mirrors [prompts/Phase01/Checklist.md](../../prompts/Phase01/Checklist.md)):
+Before moving to Phase 02, confirm (mirrors the completion checklist in [.github/prompts/phase01-robotics-industry-overview.prompt.md](../../.github/prompts/phase01-robotics-industry-overview.prompt.md)):
 - [ ] Can name major robot categories with an industry example each.
 - [ ] Can explain AGV vs AMR vs cobot vs manipulator vs humanoid.
 - [ ] Can describe robotics use in warehouse, healthcare, agriculture, mining, ports, airports.
